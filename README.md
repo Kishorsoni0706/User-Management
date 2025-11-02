@@ -1,4 +1,4 @@
-# CodeIgniter 4 Starter Panel
+# CodeIgniter 4 User Management
 
 CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
 More information can be found at the [official site](https://codeigniter.com).
@@ -37,11 +37,5 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 - json (enabled by default - don't turn it off)
 - xml (enabled by default - don't turn it off)
 
-## Features
 
-Features on this project:
-- Authentication
-- Authorization
-- User Registration
-- Menu Management with auto create controller and view file
 
